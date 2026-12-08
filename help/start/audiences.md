@@ -7,10 +7,10 @@ TQID: https://experienceleague.adobe.com/SWOFxsQrWwsWdyiaxZP2H3XuX-E0PfRu2C5zZtX
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
+source-git-commit: 5e66aa3192f15062517a2398f87212c7e7c94622
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 100%
+source-wordcount: '388'
+ht-degree: 84%
 ---
 # Utilizzare i tipi di pubblico {#gs-audiences}
 
@@ -27,6 +27,16 @@ Il pubblico creato con la composizione di dati federati di Adobe include tutti i
 Dopo aver eseguito la composizione, il pubblico risultante viene salvato in Adobe Experience Platform come pubblico esterno e reso disponibile in Adobe Real-Time Customer Data Platform e/o Adobe Journey Optimizer.
 
 Puoi attivare questi tipi di pubblico in qualsiasi destinazione supportata da Adobe Experience Platform. Scopri come utilizzare le destinazioni in [Adobe Experience Platform](https://experienceleague.adobe.com/it/docs/experience-platform/destinations/home){target="_blank"}
+
+>[!IMPORTANT]
+>
+>Prima di creare un pubblico con Federated Audience Composition, accertati che i dati di origine nel data warehouse soddisfino i requisiti di igiene dei dati. I caratteri non supportati nei dati di origine possono causare errori nella creazione del pubblico in Audience Portal.
+>
+>Alcuni esempi di caratteri non supportati includono:
+>* Barra rovesciata (`\`)
+>* Virgolette doppie (`"`) in un valore
+>* Virgolette doppie seguite da una virgola (`"",`), ad esempio: `""Nation Wide Financial"", Investment`
+>* Caratteri di controllo come `\u0000` e `\u0002`
 
 >[!NOTE]
 >
