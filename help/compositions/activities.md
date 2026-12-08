@@ -7,9 +7,9 @@ TQID: https://experienceleague.adobe.com/hyCx0law7owYRhatvfX4o9OJQkd0pYEaj47iLi5
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: 062f7f55aafbbe5999c1a0d31ddea542f9b4b75d
+source-git-commit: 77c68f4582cea830886d74a9834a73690a7f377e
 workflow-type: tm+mt
-source-wordcount: '5480'
+source-wordcount: '5559'
 ht-degree: 37%
 ---
 # Panoramica delle attività
@@ -241,7 +241,7 @@ L&#39;attività **Deduplication** rimuove eventuali risultati duplicati all&#39;
 >
 >Se hai più transizioni in entrata, devi innanzitutto selezionare il **set principale** dal menu a discesa.
 
-Dopo aver aggiunto un&#39;attività di **deduplicazione**, puoi scegliere i campi per identificare i duplicati. Seleziona **Aggiungi attributo** per identificare i campi in cui possono verificarsi duplicati.
+Dopo aver aggiunto un&#39;attività di **deduplicazione**, puoi scegliere i campi per identificare i duplicati. Select **Aggiungi attributo** per identificare i campi in cui possono verificarsi duplicati.
 
 ![](./assets/activities/deduplication.png)
 
@@ -376,7 +376,7 @@ Dopo aver scelto **Condizioni di riconciliazione avanzate**, seleziona **Crea co
 
 >[!ENDTABS]
 
-Puoi anche filtrare i dati riconciliati. Selezionare **Crea filtro** per creare una condizione personalizzata utilizzando Query Modeler. Per ulteriori informazioni sull&#39;utilizzo di Query Modeler, leggere la [Panoramica di Query Modeler](../query/home.md)
+Puoi anche filtrare i dati riconciliati. Select **Crea filtro** per creare una condizione personalizzata utilizzando Query Modeler. Per ulteriori informazioni sull&#39;utilizzo di Query Modeler, leggere la [Panoramica di Query Modeler](../query/home.md)
 
 +++
 
@@ -422,11 +422,13 @@ Dopo aver aggiunto l&#39;attività **Salva pubblico** alla composizione, puoi sp
 
 ![](./assets/activities/save-audience.png){zoomable="yes" width="30%"}
 
-Ora puoi specificare le mappature per selezionare i campi da trasferire al pubblico appena creato. Seleziona **Aggiungi mappatura pubblico** e scegli i campi del pubblico di origine e di destinazione, ripetendo il numero di volte necessario.
+Ora puoi specificare le mappature per selezionare i campi da trasferire al pubblico appena creato. Select **Aggiungi mappatura pubblico** e scegli i campi del pubblico di origine e di destinazione, ripetendo il numero di volte necessario.
 
 Dopo aver aggiunto le mappature, puoi selezionare l’identità principale e lo spazio dei nomi per identificare i profili target nel database. Il campo di identità principale viene utilizzato per identificare i profili, mentre lo spazio dei nomi dell’identità funge da chiave per identificare l’identità.
 
 Inoltre, puoi impostare la scadenza dei dati per il pubblico. La scadenza dei dati determina il numero di giorni dopo i quali scadrà l’iscrizione al pubblico. La scadenza dei dati può essere compresa tra 1 e 3650 giorni (10 anni). Per impostazione predefinita, questo valore è impostato su 30.
+
+Dopo aver salvato un pubblico, puoi utilizzare l’API Pubblico esterno per aggiornare le proprietà del pubblico esterno, inclusa l’estensione della data di scadenza dei dati. Estendi la data di scadenza per conservare i dati del pubblico oltre la data di scadenza corrente. Per ulteriori informazioni, consulta [aggiornare un pubblico esterno](https://experienceleague.adobe.com/it/docs/experience-platform/segmentation/api/external-audiences#update-audience) e [estendere la scadenza dei dati per un pubblico esterno](https://experienceleague.adobe.com/it/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration).
 
 +++
 
@@ -529,7 +531,7 @@ Se selezioni uno schema standard, dovrai scegliere il set di dati in cui viene s
 
 ![La sezione del set di dati selezionato è evidenziata.](/help/compositions/assets/activities/enrich-fields/select-dataset-standard.png){width="300" zoomable="yes"}
 
-Dopo aver selezionato il set di dati, puoi visualizzare il campo dell’identità primaria che verrà utilizzato per identificare i profili nel database. Tuttavia, dovrai mappare i campi primario e obbligatorio. Seleziona **[!UICONTROL Aggiungi campi]** e specifica il campo **[!UICONTROL Source]** (dati esterni) e il campo **[!UICONTROL Destination]** (campo schema) per ogni attributo che desideri mappare.
+Dopo aver selezionato il set di dati, puoi visualizzare il campo dell’identità primaria che verrà utilizzato per identificare i profili nel database. Tuttavia, dovrai mappare i campi primario e obbligatorio. Select **[!UICONTROL Aggiungi campi]** e specifica il campo **[!UICONTROL Source]** (dati esterni) e il campo **[!UICONTROL Destination]** (campo schema) per ogni attributo che desideri mappare.
 
 ![Il pulsante Aggiungi campi e la sezione di mappatura campi sono evidenziati.](/help/compositions/assets/activities/enrich-fields/specify-mapping-standard.png){width="300" zoomable="yes"}
 
@@ -550,7 +552,7 @@ Se selezioni uno schema relazionale, dovrai scegliere il set di dati in cui vien
 
 ![La sezione del set di dati selezionato è evidenziata.](/help/compositions/assets/activities/enrich-fields/select-dataset-relational.png){width="300" zoomable="yes"}
 
-Dopo aver selezionato il set di dati, puoi visualizzare la chiave primaria e il descrittore di versione per il database.  Tuttavia, è necessario mappare la chiave primaria e i campi obbligatori. Seleziona **[!UICONTROL Aggiungi campo]s** e specifica il campo **[!UICONTROL Source]** (dati esterni) e il campo **[!UICONTROL Destination]** (campo schema) per ogni attributo che desideri mappare.
+Dopo aver selezionato il set di dati, puoi visualizzare la chiave primaria e il descrittore di versione per il database.  Tuttavia, è necessario mappare la chiave primaria e i campi obbligatori. Select **[!UICONTROL Aggiungi campo]s** e specifica il campo **[!UICONTROL Source]** (dati esterni) e il campo **[!UICONTROL Destination]** (campo schema) per ogni attributo che desideri mappare.
 
 ![Il pulsante Aggiungi campi e la sezione di mappatura campi sono evidenziati.](/help/compositions/assets/activities/enrich-fields/specify-mapping-relational.png){width="300" zoomable="yes"}
 
@@ -619,7 +621,7 @@ L&#39;attività **Split** separa il gruppo in ingresso in più parti, a seconda 
 >
 >Prima di eseguire la composizione, assicuratevi di aver ordinato i sottoinsiemi nell&#39;ordine in cui desiderate eseguire le suddivisioni.
 
-Dopo aver aggiunto l&#39;attività **Dividi** alla composizione, ora puoi determinare come impostare il pubblico in modo secondario. Seleziona **Aggiungi segmento** per creare i tuoi diversi percorsi di diramazione.
+Dopo aver aggiunto l&#39;attività **Dividi** alla composizione, ora puoi determinare come impostare il pubblico in modo secondario. Aggiungi il **segmento** di Select per creare i tuoi diversi percorsi di diramazione.
 
 Ora puoi fornire dettagli per ciascuno di questi percorsi secondari. Puoi assegnare un nome al percorso secondario e le condizioni del filtro. Per creare una condizione di filtro, selezionare **Crea filtro** e configurare la regola di filtro utilizzando Query Modeler. Per ulteriori informazioni sull&#39;utilizzo di Query Modeler, leggere la [Panoramica di Query Modeler](../query/home.md).
 
